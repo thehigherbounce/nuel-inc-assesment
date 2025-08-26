@@ -1,0 +1,11 @@
+// Home feature components barrel exports
+export { DateRangeSelector } from './date-range-selector'
+export { KPICards } from './kpi-cards'
+export { ProductDrawer } from './product-drawer'
+export { ProductFilters } from './product-filters'
+export { ProductDetail } from './product-detail'
+export { ProductRow } from './product-row'
+export { ProductsTable } from './products-table'
+export { StockDemandChart } from './stock-demand-chart'
+export { TransferStockForm } from './transfer-stock-form'
+export { UpdateDemandForm } from './update-demand-form'
